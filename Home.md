@@ -1,17 +1,23 @@
-# Welcome to the assistive-technologies wiki!
+# Assistive Technologies
 
 ## Alternative Input Device 
  [Special Keyboards](http://www.maltron.com)
 
-Examples of alternative input devices would include special keyboards with bigger keys, that are programmable, or have keyguards.  These type of devices are useful to students with disabilities like Cerebral Palsy (spasticity) or Parkinson's (tremor) to stabilize their hands on the keyguard prior to activating a key. This prevents accidental key presses, pressing two keys at the same time or repeatedly hitting a single key.  Alternative input devices provide multiple means of action and expression by varying the methods for response and navigation.
+Examples of alternative input devices would include special keyboards with bigger keys, that are programmable, or have keyguards.  
+#### Accommodations:
+These type of devices are useful to students with disabilities like Cerebral Palsy (spasticity) or Parkinson's (tremor) to stabilize their hands on the keyguard prior to activating a key. This prevents accidental key presses, pressing two keys at the same time or repeatedly hitting a single key.  
+#### Support for UDL: 
+Alternative input devices provide multiple means of action and expression by varying the methods for response and navigation.
 
 ## Read&Write for Google Chrome
 
 Read&Write for Google Chrome
 
-Accommodations: Text-to-speech, speech-to-text, word prediction, highlighting, and more.
+### Accommodations: 
+Text-to-speech, speech-to-text, word prediction, highlighting, and more.
 Applicable Exceptionalities: Dyslexia, ADHD, visual impairment.
-Support for UDL: Various features like text-to-speech, word prediction, and highlighting provide multiple means of representation, action, expression, and engagement.
+### Support for UDL: 
+Various features like text-to-speech, word prediction, and highlighting provide multiple means of representation, action, expression, and engagement.
 # Co:Writer Universal
 
 Co:Writer Universal
