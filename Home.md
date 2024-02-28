@@ -17,7 +17,7 @@ Dyslexia, ADHD, visual impairment.
 #### Support for UDL: 
 Various features like text-to-speech, word prediction, and highlighting provide multiple means of representation, action, expression, and engagement.
 
-# Co:Writer Universal
+## Co:Writer Universal
 [Co:Writer Universal](https://chromewebstore.google.com/detail/cowriter-universal-app/lahlmdogjpblkonckkgbljegkiijjbag)
 #### Accommodations: 
 Word prediction, speech-to-text, customizable word bank.
@@ -26,7 +26,7 @@ Dysgraphia, dyslexia, ADHD.
 #### Support for UDL: 
 Assists with writing tasks by predicting words and converting speech to text, aligning with UDL's principle of providing alternatives for expression.
 
-# Scrible Toolbar
+## Scrible Toolbar
 [Scrible Toolbar](https://chromewebstore.google.com/detail/scrible-extension/lijhjhlnfifgoabbihoobnfapogkcjgk)
 #### Accommodations: 
 Annotating, highlighting, and organizing research.
@@ -35,7 +35,7 @@ ADHD, executive functioning difficulties, learning disabilities.
 #### Support for UDL: 
 Organizes information and enables text annotation, addressing UDL's multiple means of representation and engagement.
 
-# EquatIO - Math Made Digital
+## EquatIO - Math Made Digital
 [EquatIO - Math Made Digital](https://chromewebstore.google.com/detail/equatio-math-made-digital/hjngolefdpdnooamgdldlkjgmdcmcjnc)
 #### Accommodations: 
 Creating and editing math equations, graphs, and formulas.
@@ -44,7 +44,7 @@ Dyscalculia, visual impairments.
 #### Support for UDL: 
 Enables students to express mathematical ideas digitally, catering to different learning styles and abilities, thus aligning with the UDL principle of providing multiple means of expression.
 
-# MindMeister
+## MindMeister
 [MindMeister](https://www.mindmeister.com/)
 #### Accommodations: 
 Mind mapping, brainstorming, organizing thoughts visually.
@@ -53,7 +53,7 @@ ADHD, executive functioning difficulties, learning disabilities.
 #### Support for UDL: 
 This tool helps you visually organize your ideas, providing various options for representation and engagement.
 
-# Speechnotes
+## Speechnotes
 [Speechnotes](https://speechnotes.co/)
 #### Accommodations: 
 Speech-to-text note-taking.
@@ -62,7 +62,7 @@ Dysgraphia, dyslexia, ADHD.
 #### Support for UDL: 
 Provides an alternative means of note-taking, supporting the UDL guideline of providing multiple means of action and expression.
 
-# Ginger
+## Ginger
 [Ginger](https://www.gingersoftware.com/)
 #### Accommodations: 
 Grammar and spell-checking, sentence rephrasing.
@@ -71,7 +71,7 @@ Dyslexia, ADHD, language disorders.
 #### Support for UDL: 
 Assists in refining written expression, supporting the UDL principle of providing multiple means of action and expression.
 
-# Google Keep
+## Google Keep
 [Google Keep](https://keep.google.com/)
 #### Accommodations: 
 Note-taking, organizing information, setting reminders.
@@ -80,7 +80,7 @@ ADHD, executive functioning difficulties.
 #### Support for UDL: 
 Our platform allows for flexible note-taking and information organization, providing multiple ways to engage with content and align with UDL principles.
 
-# Texthelp PDF Reader
+## Texthelp PDF Reader
 [Texthelp PDF Reader](https://chromewebstore.google.com/detail/texthelp-pdf-reader-app/ohfjebjepnlldifcbcfmopifaebcjehc?hl=en-GB)
 #### Accommodations: 
 Text-to-speech, annotating PDFs, highlighting.
@@ -89,7 +89,7 @@ Dyslexia, visual impairment.
 #### Support for UDL: 
 Provides digital text access with customizable reading supports, adhering to Universal Design for Learning guidelines.
 
-# Google Classroom
+## Google Classroom
 [Google Classroom](https://classroom.google.com/)
 #### Accommodations: 
 Assignment management, communication, collaboration.
