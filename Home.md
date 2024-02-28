@@ -98,3 +98,4 @@ Various exceptionalities benefiting from organizational support and digital comm
 #### Support for UDL: 
 Aligning with the UDL principle of providing multiple ways to engage and represent, it facilitates the distribution of materials, communication, and collaboration among students.
 
+# Enabling Assistive Technology on Common Classroom Technology Tools Infographic
