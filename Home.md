@@ -12,47 +12,65 @@ Alternative input devices provide multiple means of action and expression by var
 [Read&Write for Google Chrome](https://chromewebstore.google.com/detail/inoeonmfapjbbkmdafoankkfajkcphgd)
 #### Accommodations: 
 Text-to-speech, speech-to-text, word prediction, highlighting, and more.
-Applicable Exceptionalities: Dyslexia, ADHD, visual impairment.
+#### Applicable Exceptionalities: 
+Dyslexia, ADHD, visual impairment.
 #### Support for UDL: 
 Various features like text-to-speech, word prediction, and highlighting provide multiple means of representation, action, expression, and engagement.
 
 # Co:Writer Universal
 [Co:Writer Universal](https://chromewebstore.google.com/detail/cowriter-universal-app/lahlmdogjpblkonckkgbljegkiijjbag)
-#### Accommodations: Word prediction, speech-to-text, customizable word bank.
-Applicable Exceptionalities: Dysgraphia, dyslexia, ADHD.
-#### Support for UDL: Assists with writing tasks by predicting words and converting speech to text, aligning with UDL's principle of providing alternatives for expression.
+#### Accommodations: 
+Word prediction, speech-to-text, customizable word bank.
+#### Applicable Exceptionalities: 
+Dysgraphia, dyslexia, ADHD.
+#### Support for UDL: 
+Assists with writing tasks by predicting words and converting speech to text, aligning with UDL's principle of providing alternatives for expression.
 
 # Scrible Toolbar
 [Scrible Toolbar](https://chromewebstore.google.com/detail/scrible-extension/lijhjhlnfifgoabbihoobnfapogkcjgk)
-#### Accommodations: Annotating, highlighting, and organizing research.
-#### Applicable Exceptionalities: ADHD, executive functioning difficulties, learning disabilities.
-#### Support for UDL: Organizes information and enables text annotation, addressing UDL's multiple means of representation and engagement.
+#### Accommodations: 
+Annotating, highlighting, and organizing research.
+#### Applicable Exceptionalities: 
+ADHD, executive functioning difficulties, learning disabilities.
+#### Support for UDL: 
+Organizes information and enables text annotation, addressing UDL's multiple means of representation and engagement.
 
 # EquatIO - Math Made Digital
 [EquatIO - Math Made Digital](https://chromewebstore.google.com/detail/equatio-math-made-digital/hjngolefdpdnooamgdldlkjgmdcmcjnc)
-#### Accommodations: Creating and editing math equations, graphs, and formulas.
-#### Applicable Exceptionalities: Dyscalculia, visual impairments.
-#### Support for UDL: Enables students to express mathematical ideas digitally, catering to different learning styles and abilities, thus aligning with the UDL principle of providing multiple means of expression.
+#### Accommodations: 
+Creating and editing math equations, graphs, and formulas.
+#### Applicable Exceptionalities: 
+Dyscalculia, visual impairments.
+#### Support for UDL: 
+Enables students to express mathematical ideas digitally, catering to different learning styles and abilities, thus aligning with the UDL principle of providing multiple means of expression.
 
 # MindMeister
 [MindMeister](https://www.mindmeister.com/)
-#### Accommodations: Mind mapping, brainstorming, organizing thoughts visually.
-#### Applicable Exceptionalities: ADHD, executive functioning difficulties, learning disabilities.
-#### Support for UDL: This tool helps you visually organize your ideas, providing various options for representation and engagement.
+#### Accommodations: 
+Mind mapping, brainstorming, organizing thoughts visually.
+#### Applicable Exceptionalities: 
+ADHD, executive functioning difficulties, learning disabilities.
+#### Support for UDL: 
+This tool helps you visually organize your ideas, providing various options for representation and engagement.
 
 # Speechnotes
 [Speechnotes](https://speechnotes.co/)
-#### Accommodations: Speech-to-text note-taking.
-#### Applicable Exceptionalities: Dysgraphia, dyslexia, ADHD.
-#### Support for UDL: Provides an alternative means of note-taking, supporting the UDL guideline of providing multiple means of action and expression.
+#### Accommodations: 
+Speech-to-text note-taking.
+#### Applicable Exceptionalities: 
+Dysgraphia, dyslexia, ADHD.
+#### Support for UDL: 
+Provides an alternative means of note-taking, supporting the UDL guideline of providing multiple means of action and expression.
 
-7. Ginger
+# Ginger
+[Ginger](https://www.gingersoftware.com/)
+#### Accommodations: 
+Grammar and spell-checking, sentence rephrasing.
+#### Applicable Exceptionalities: 
+Dyslexia, ADHD, language disorders.
+#### Support for UDL: 
+Assists in refining written expression, supporting the UDL principle of providing multiple means of action and expression.
 
-Ginger
-
-Accommodations: Grammar and spell-checking, sentence rephrasing.
-Applicable Exceptionalities: Dyslexia, ADHD, language disorders.
-Support for UDL: Assists in refining written expression, supporting the UDL principle of providing multiple means of action and expression.
 8. Google Keep
 
 Google Keep
