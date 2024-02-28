@@ -71,25 +71,30 @@ Dyslexia, ADHD, language disorders.
 #### Support for UDL: 
 Assists in refining written expression, supporting the UDL principle of providing multiple means of action and expression.
 
-8. Google Keep
+# Google Keep
+[Google Keep](https://keep.google.com/)
+#### Accommodations: 
+Note-taking, organizing information, setting reminders.
+#### Applicable Exceptionalities: 
+ADHD, executive functioning difficulties.
+#### Support for UDL: 
+Our platform allows for flexible note-taking and information organization, providing multiple ways to engage with content and align with UDL principles.
 
-Google Keep
+# Texthelp PDF Reader
+[Texthelp PDF Reader](https://chromewebstore.google.com/detail/texthelp-pdf-reader-app/ohfjebjepnlldifcbcfmopifaebcjehc?hl=en-GB)
+#### Accommodations: 
+Text-to-speech, annotating PDFs, highlighting.
+#### Applicable Exceptionalities: 
+Dyslexia, visual impairment.
+#### Support for UDL: 
+Provides digital text access with customizable reading supports, adhering to Universal Design for Learning guidelines.
 
-Accommodations: Note-taking, organizing information, setting reminders.
-Applicable Exceptionalities: ADHD, executive functioning difficulties.
-Support for UDL: Our platform allows for flexible note-taking and information organization, providing multiple ways to engage with content and align with UDL principles.
-9. Texthelp PDF Reader
-
-Texthelp PDF Reader
-
-Accommodations: Text-to-speech, annotating PDFs, highlighting.
-Applicable Exceptionalities: Dyslexia, visual impairment.
-Support for UDL: Provides digital text access with customizable reading supports, adhering to Universal Design for Learning guidelines.
-10. Google Classroom
-
-Google Classroom
-
-Accommodations: Assignment management, communication, collaboration.
-Applicable Exceptionalities: Various exceptionalities benefiting from organizational support and digital communication.
-Support for UDL: Aligning with the UDL principle of providing multiple ways to engage and represent, it facilitates the distribution of materials, communication, and collaboration among students.
+# Google Classroom
+[Google Classroom](https://classroom.google.com/)
+#### Accommodations: 
+Assignment management, communication, collaboration.
+#### Applicable Exceptionalities: 
+Various exceptionalities benefiting from organizational support and digital communication.
+#### Support for UDL: 
+Aligning with the UDL principle of providing multiple ways to engage and represent, it facilitates the distribution of materials, communication, and collaboration among students.
 
