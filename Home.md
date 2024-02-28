@@ -10,30 +10,26 @@ These type of devices are useful to students with disabilities like Cerebral Pal
 Alternative input devices provide multiple means of action and expression by varying the methods for response and navigation.
 
 ## Read&Write for Google Chrome
-
-Read&Write for Google Chrome
-
+[Read&Write for Google Chrome](https://chromewebstore.google.com/detail/inoeonmfapjbbkmdafoankkfajkcphgd)
 ### Accommodations: 
 Text-to-speech, speech-to-text, word prediction, highlighting, and more.
 Applicable Exceptionalities: Dyslexia, ADHD, visual impairment.
 ### Support for UDL: 
 Various features like text-to-speech, word prediction, and highlighting provide multiple means of representation, action, expression, and engagement.
+
 # Co:Writer Universal
-
-Co:Writer Universal
-
-Accommodations: Word prediction, speech-to-text, customizable word bank.
+[Co:Writer Universal](https://chromewebstore.google.com/detail/cowriter-universal-app/lahlmdogjpblkonckkgbljegkiijjbag)
+### Accommodations: Word prediction, speech-to-text, customizable word bank.
 Applicable Exceptionalities: Dysgraphia, dyslexia, ADHD.
-Support for UDL: Assists with writing tasks by predicting words and converting speech to text, aligning with UDL's principle of providing alternatives for expression.
+### Support for UDL: Assists with writing tasks by predicting words and converting speech to text, aligning with UDL's principle of providing alternatives for expression.
+
 # Scrible Toolbar
+[Scrible Toolbar](https://chromewebstore.google.com/detail/scrible-extension/lijhjhlnfifgoabbihoobnfapogkcjgk)
+### Accommodations: Annotating, highlighting, and organizing research.
+### Applicable Exceptionalities: ADHD, executive functioning difficulties, learning disabilities.
+### Support for UDL: Organizes information and enables text annotation, addressing UDL's multiple means of representation and engagement.
 
-Scrible Toolbar
-
-Accommodations: Annotating, highlighting, and organizing research.
-Applicable Exceptionalities: ADHD, executive functioning difficulties, learning disabilities.
-Support for UDL: Organizes information and enables text annotation, addressing UDL's multiple means of representation and engagement.
 # EquatIO - Math Made Digital
-
 EquatIO - Math Made Digital
 
 Accommodations: Creating and editing math equations, graphs, and formulas.
